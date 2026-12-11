@@ -8,7 +8,6 @@ import HeroName from "../components/home/HeroName";
 import Signature from "../components/home/Signature";
 import SplitWords from "../components/ui/SplitWords";
 import { onHeroReady } from "../hooks/useIntro";
-import { projects } from "../data/projects";
 import TechOrbit from "../components/home/TechOrbit";
 import Galaxy from "../components/galaxy/Galaxy";
 import HomeFloat from "../components/home/HomeFloat";
@@ -96,22 +95,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="fade-up info pointer-events-auto absolute right-6 top-24 hidden text-right text-sm md:right-10 md:block">
-            <p className="text-cream/50">Selected work</p>
-            <ul className="mt-1 space-y-0.5">
-              {projects.map((p, i) => (
-                <li key={p.slug}>
-                  <Link
-                    to={`/work/${p.slug}`}
-                    className="inline-block transition-colors hover:text-gold"
-                  >
-                    <span className="mr-2 text-cream/40">0{i + 1}</span>
-                    {p.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+        
 
         <div className="absolute inset-x-6 bottom-[calc(var(--name)*1.05)] flex flex-col items-start gap-4 md:inset-x-10 md:flex-row md:items-end md:justify-between">
   <p className="max-w-[300px] text-sm leading-relaxed text-cream/80 md:max-w-[260px]">
