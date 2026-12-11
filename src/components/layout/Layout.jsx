@@ -6,7 +6,6 @@ import MenuOverlay from "../menu/MenuOverlay";
 import Cursor from "./Cursor";
 import Loader from "./Loader";
 import { getLenis } from "../../hooks/useLenis";
-import { prefetchAvatar } from "../avatar/prefetchAvatar";
 
 
 const titles = { "/": "Home", "/work": "Work", "/about": "About", "/contact": "Contact" };
@@ -26,11 +25,6 @@ const introSeen = () => {
 };
 
 export default function Layout() {
-    // Download the avatar model in the background after the page has settled
-  useEffect(() => {
-    const id = setTimeout(prefetchAvatar, 300)
-    return () => clearTimeout(id)
-  }, [])
   const [open, setOpen] = useState(false);
   const [intro, setIntro] = useState(() => !introSeen());
   const { pathname } = useLocation();

@@ -10,7 +10,6 @@ import SplitWords from "../components/ui/SplitWords";
 import { onHeroReady } from "../hooks/useIntro";
 import TechOrbit from "../components/home/TechOrbit";
 import Galaxy from "../components/galaxy/Galaxy";
-import HomeFloat from "../components/home/HomeFloat";
 import SpaceDust from "../components/home/SpaceDust";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -113,7 +112,6 @@ export default function Home() {
         <HeroName />
       </section>
       <SpaceDust/>
-      <HomeFloat/>
       <Galaxy/>
     </main>
   );

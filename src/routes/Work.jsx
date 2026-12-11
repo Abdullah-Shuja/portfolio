@@ -46,7 +46,7 @@ export default function Work() {
       <p className="w-intro absolute bottom-6 right-6 z-10 text-xs tracking-[0.25em] text-cream/60 md:right-10">
         {pad(pos + 1)} / {pad(total)}
       </p>
-              <WorkWord size={200} className="w-intro absolute right-[8%] top-[3%] z-0 hidden md:flex" />
+              <WorkWord size={150} className="w-intro absolute right-[8%] top-[3%] z-0 hidden md:flex" />
             <p
         aria-hidden="true"
         className="w-intro pointer-events-none absolute bottom-0 left-4 z-0 hidden font-display text-[length:min(11vw,19vh)] italic leading-[0.8] md:left-8 md:block"

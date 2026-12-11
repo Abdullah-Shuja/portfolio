@@ -1,7 +1,6 @@
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { useMagnetic } from "../../hooks/useMagnetic";
-import AboutWave from "./AboutWave";
 
 // The closing section with a button that leans towards the mouse.
 export default function AboutCta() {
@@ -9,10 +8,7 @@ export default function AboutCta() {
   useMagnetic(button, 0.35);
 
   return (
-    <section className="relative overflow-hidden border-t border-cream/15 px-6 py-24 text-center md:py-40">
-      <div className="pointer-events-none absolute bottom-0 right-[1%] hidden xl:block">
-      <AboutWave />
-      </div>
+    <section className="relative overflow-hidden border-t border-cream/15 px-6 py-24 text-center md:py-40"> 
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-1/2 h-[50vmax] w-[50vmax] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-[120px]"

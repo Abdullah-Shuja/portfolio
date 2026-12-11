@@ -73,7 +73,6 @@ export default function AboutHero() {
             }}
           />
 
-        {/* <AboutAvatar/> */}
 
           <svg
             viewBox="0 0 200 200"
